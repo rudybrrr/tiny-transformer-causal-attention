@@ -1,0 +1,27 @@
+{
+  "checks": {
+    "Data unchanged (108/36 docs, context 24, V = 30)": true,
+    "Windows 507 train / 432 validation": true,
+    "Targets are inputs shifted by one": true,
+    "Train and validation documents disjoint": true,
+    "Final newline never an input": true,
+    "Baseline: brief settings, seed=SEED, steps=160": true,
+    "Baseline trained with SeparateAttention": true,
+    "Learned parameters changed, position buffer fixed": true,
+    "Training exactly reproducible": true,
+    "Reload logits match (2 validation windows)": true,
+    "Wrong config: heads silent, FF and class loud": true
+  },
+  "newline_as_target": {
+    "train": 89,
+    "validation": 36
+  },
+  "determinism": {
+    "Initial weights (SHA-256)": true,
+    "Batch sequence (SHA-256)": true,
+    "Final weights (SHA-256)": true,
+    "Validation loss at every checkpoint": true,
+    "Gradient norm at every update": true
+  },
+  "reload_difference": 0.0
+}

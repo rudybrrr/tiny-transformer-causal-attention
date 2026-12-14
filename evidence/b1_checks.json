@@ -1,0 +1,11 @@
+{
+  "Hypothesis saved before the variant was trained (this run)": true,
+  "Variant: only ff_hidden changed (128 -> 64)": true,
+  "Identical batch sequence (asserted)": true,
+  "Both runs: seed=SEED, steps=160, SeparateAttention, positions on": true,
+  "Parameter counts reported (14,718 vs 10,558)": true,
+  "Validation checkpoints 0, 40, 80, 120, 160 for both": true,
+  "Validation-curve plot saved": true,
+  "Four greedy completions (40 characters) recorded": true,
+  "results.json contains Baseline and Variant": true
+}

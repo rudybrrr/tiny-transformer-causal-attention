@@ -1,0 +1,138 @@
+{
+  "faulty_weights": [
+    [
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.3856201469898224,
+      0.6143798828125,
+      0.0,
+      0.0
+    ],
+    [
+      0.7802184224128723,
+      0.12042072415351868,
+      0.09936091303825378,
+      0.0
+    ]
+  ],
+  "repaired_weights": [
+    [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.06064131110906601,
+      0.939358651638031,
+      0.0,
+      0.0
+    ],
+    [
+      0.25891658663749695,
+      0.41251251101493835,
+      0.3285708725452423,
+      0.0
+    ],
+    [
+      0.7198159098625183,
+      0.11109805852174759,
+      0.09166864305734634,
+      0.07741735875606537
+    ]
+  ],
+  "faulty_rows": [
+    {
+      "row": 0,
+      "finite": false,
+      "sums_to_1": false,
+      "future_zero": false,
+      "self_available": false
+    },
+    {
+      "row": 1,
+      "finite": true,
+      "sums_to_1": true,
+      "future_zero": true,
+      "self_available": false
+    },
+    {
+      "row": 2,
+      "finite": true,
+      "sums_to_1": true,
+      "future_zero": true,
+      "self_available": false
+    },
+    {
+      "row": 3,
+      "finite": true,
+      "sums_to_1": true,
+      "future_zero": true,
+      "self_available": false
+    }
+  ],
+  "repaired_rows": [
+    {
+      "row": 0,
+      "finite": true,
+      "sums_to_1": true,
+      "future_zero": true,
+      "self_available": true
+    },
+    {
+      "row": 1,
+      "finite": true,
+      "sums_to_1": true,
+      "future_zero": true,
+      "self_available": true
+    },
+    {
+      "row": 2,
+      "finite": true,
+      "sums_to_1": true,
+      "future_zero": true,
+      "self_available": true
+    },
+    {
+      "row": 3,
+      "finite": true,
+      "sums_to_1": true,
+      "future_zero": true,
+      "self_available": true
+    }
+  ],
+  "self_blind_rows": [
+    1,
+    2,
+    3
+  ],
+  "t1_faulty_is_nan": true,
+  "full_model": {
+    "nan_positions": [
+      0
+    ],
+    "later_positions_max_change": 0.3856559097766876,
+    "good_loss": 3.546463966369629,
+    "faulty_loss_finite": false
+  },
+  "findings": {
+    "Brief checks fail on the faulty mask": true,
+    "Faulty rows 1-3 pass all three brief checks": true,
+    "Self-available check fails on every faulty row": true,
+    "Faulty and repaired shapes identical": true,
+    "Repaired mask passes all 4 checks": true,
+    "T = 1: faulty all NaN, repaired exactly 1": true,
+    "Full model: NaN logits at position 0 only": true,
+    "Full model: training loss is non-finite": true
+  }
+}

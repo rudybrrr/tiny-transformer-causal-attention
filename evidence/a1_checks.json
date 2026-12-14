@@ -1,0 +1,123 @@
+{
+  "checks": {
+    "SeparateAttention layer checks": true,
+    "Independent Q/K/V layers": true,
+    "Assigned shape trace (11 tensors)": true,
+    "Future weights zero, all heads": true,
+    "Full-model last-token test (T = 24)": true,
+    "Causality sweep, 23 positions": true,
+    "Test sensitivity (unmasked leak > tol)": true,
+    "T = 1 weights exactly 1, finite": true,
+    "T = 1 vs T = 24 at position 0": true
+  },
+  "causality": {
+    "config": {
+      "width": 32,
+      "heads": 4,
+      "vocab_size": 30,
+      "T": 24
+    },
+    "unmasked_change": 0.02644708752632141,
+    "repaired_change": 0.0,
+    "sweep_positions_tested": 23,
+    "sweep_max_change": 0.0,
+    "tolerance": 1e-05,
+    "passed": true
+  },
+  "boundary": {
+    "boundary_logits_shape": [
+      2,
+      1,
+      30
+    ],
+    "boundary_weights_shape": [
+      2,
+      4,
+      1,
+      1
+    ],
+    "all_weights_exactly_one": true,
+    "finite": true,
+    "first_position_difference_vs_T24": 2.384185791015625e-07,
+    "tolerance": 1e-05,
+    "passed": true
+  },
+  "shapes": {
+    "IDs [B,T]": [
+      2,
+      5
+    ],
+    "Embeddings [B,T,D]": [
+      2,
+      5,
+      32
+    ],
+    "Q before head split [B,T,D]": [
+      2,
+      5,
+      32
+    ],
+    "K before head split [B,T,D]": [
+      2,
+      5,
+      32
+    ],
+    "V before head split [B,T,D]": [
+      2,
+      5,
+      32
+    ],
+    "Q after head split [B,H,T,D/H]": [
+      2,
+      4,
+      5,
+      8
+    ],
+    "K after head split [B,H,T,D/H]": [
+      2,
+      4,
+      5,
+      8
+    ],
+    "V after head split [B,H,T,D/H]": [
+      2,
+      4,
+      5,
+      8
+    ],
+    "Attention weights [B,H,T,T]": [
+      2,
+      4,
+      5,
+      5
+    ],
+    "Block output [B,T,D]": [
+      2,
+      5,
+      32
+    ],
+    "Logits [B,T,V]": [
+      2,
+      5,
+      30
+    ]
+  },
+  "parameters": {
+    "baseline": {
+      "Token embedding": 960,
+      "Attention (q, k, v, proj)": 4224,
+      "LayerNorms (ln1, ln2, final)": 192,
+      "Feed-forward network": 8352,
+      "Vocabulary output layer": 990
+    },
+    "variant": {
+      "Token embedding": 960,
+      "Attention (q, k, v, proj)": 4224,
+      "LayerNorms (ln1, ln2, final)": 192,
+      "Feed-forward network": 4192,
+      "Vocabulary output layer": 990
+    },
+    "baseline_total": 14718,
+    "variant_total": 10558
+  }
+}

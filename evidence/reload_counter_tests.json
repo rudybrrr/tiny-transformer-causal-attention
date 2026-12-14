@@ -1,0 +1,6 @@
+{
+  "wrong_heads_loads_silently": true,
+  "wrong_heads_max_logit_difference": 6.845821857452393,
+  "wrong_ff_width_error": "size mismatch for block.ff.0.weight: copying a param with shape torch.Size([128, 32]) from checkpoint, the shape in current model is torch.Size([64, 32]).",
+  "wrong_attention_class_error": "Missing key(s) in state_dict: \"block.attn.qkv.weight\", \"block.attn.qkv.bias\"."
+}

@@ -1,0 +1,126 @@
+{
+  "a1_causality_sweep.png": {
+    "bytes": 46419,
+    "sha256": "dfacfeb9b07ff2e60f48627baa71f0836098c0a9421a50d2a404519ad24cc3b5"
+  },
+  "a1_checks.json": {
+    "bytes": 2331,
+    "sha256": "b9480dca4163c7c43f42f641a069a131ce1833eea24856e0785c0461bc14535e"
+  },
+  "a1_parameter_breakdown.png": {
+    "bytes": 39749,
+    "sha256": "ed512fcf7e922a3824f3d1944e77f0d38ab9831687b6dcdb8e1dc7537c7a57e6"
+  },
+  "a2_checks.json": {
+    "bytes": 2539,
+    "sha256": "e49f01a6ccfb98111b6b6dfe3505fbfd7dec4caff42ae6190904dff34ef99dcb"
+  },
+  "a2_faulty_vs_repaired.png": {
+    "bytes": 63297,
+    "sha256": "fb8d864a2b7e30fddac6f8eb0af21a5a23d3505992b6b6687b75bd9d1e17cbf0"
+  },
+  "a3_baseline_curves.png": {
+    "bytes": 65763,
+    "sha256": "446319df6ba29df0d7fefadf11499af6937851830989910f80739e56c381acab"
+  },
+  "a3_checks.json": {
+    "bytes": 931,
+    "sha256": "e3a92cebbf4f13d0f6cd35a7029cb5705f697e1af46a4335d9194f7d5cfd1816"
+  },
+  "b1_attention_patterns.png": {
+    "bytes": 52481,
+    "sha256": "2ad3096f1d92ed8089902e3cf3e0c7e0d9f3aa16d6ecff65c9c2f78a711414d9"
+  },
+  "b1_checks.json": {
+    "bytes": 522,
+    "sha256": "a4ba97ee24c5f16ff31f1aa6e9a6ff3ee5e1318a9c00c4e9581a3991068d50c7"
+  },
+  "b1_confidence.png": {
+    "bytes": 46256,
+    "sha256": "854f0d876a70a243e857fb7fa0c9523d66892b71411472f000ac34abf188339c"
+  },
+  "b1_dense_evaluation.json": {
+    "bytes": 62260,
+    "sha256": "1d18d3ff48880ae03204ff6a611eecf3ecf66f3d85b05d2c102a6ce9f0fc16ce"
+  },
+  "b1_dense_validation.png": {
+    "bytes": 76286,
+    "sha256": "aceb7090027eab36e960bea3de3dc6952f97d87dee6138b0491f7393248fc22d"
+  },
+  "b1_knockout.png": {
+    "bytes": 36134,
+    "sha256": "e7eb1b138e11214c41ca4b15851d5296a8b7b9b7cf24ed7e81b1317972c7f5d3"
+  },
+  "b1_loss_by_role.png": {
+    "bytes": 37727,
+    "sha256": "ba0a4e99391a5a8b95c3d79e4599db63ed69addc83672db20a3cd4e137b8ba13"
+  },
+  "b1_per_document_difference.png": {
+    "bytes": 35319,
+    "sha256": "92b45cd70fb35bf3d6f636b34bb20b277822f919c170f7a0c431dceb6a10f10d"
+  },
+  "b1_training_dynamics.png": {
+    "bytes": 215629,
+    "sha256": "42ecec2de3b5c8e0a66f89c3b536d44b508fb60f016049788dcbc076dc63ea88"
+  },
+  "b1_unseen_characters.json": {
+    "bytes": 734,
+    "sha256": "af2280d1ccaca4e4ac6bf50fb03ba281b9a85d95e5c824eb0e63315dd8179624"
+  },
+  "b1_validation_curves.png": {
+    "bytes": 70059,
+    "sha256": "db550efb9dd24404238b90f4dfb7031ab5cbdbbd54f4ae3855d11e31308982c7"
+  },
+  "baseline.pt": {
+    "bytes": 69501,
+    "sha256": "35be2020f05ee0710bdae2f08cca76371b22b9d483256c0ce542848a7c5ad0a7"
+  },
+  "baseline_config.json": {
+    "bytes": 231,
+    "sha256": "1ea0e496833e2fe0a22d2d66792a03552e9d99978376cd0d02f3ccf96be92d61"
+  },
+  "hypothesis.json": {
+    "bytes": 964,
+    "sha256": "e6505e450b8e1bd549aa30581d047acc9524d05df2b14cd7ca56c9ca4e84219e"
+  },
+  "progress_baseline.json": {
+    "bytes": 108,
+    "sha256": "7ab6ef72adc7611d5a89a9c00ad9dea2fff0ab728d702e377a584c623539cf11"
+  },
+  "progress_baseline_dense.json": {
+    "bytes": 113,
+    "sha256": "f5cb9ccc15dce2e32603d54d04820b0a1c40c5bbf5d9292b98d982ca5bf2a4f4"
+  },
+  "progress_baseline_repeat.json": {
+    "bytes": 114,
+    "sha256": "dbaab95e6f3f5b6547e034d55f887f2d6a0992cff2fb9ee70f74f5893343059f"
+  },
+  "progress_variant.json": {
+    "bytes": 107,
+    "sha256": "7d6511ad73163e8d1c5dd7f49057cb72a66a7112198b5c7dda6d18b032c250db"
+  },
+  "progress_variant_dense.json": {
+    "bytes": 112,
+    "sha256": "f1419ecc241f26f7adeecb225c95643b4691a0f066a1621b731a394531f4da22"
+  },
+  "reference_baselines.json": {
+    "bytes": 332,
+    "sha256": "b7d4f6cdeb8995ebcd65935f7ba2599b0bea1d18b1b8fc0bb57f80684756f551"
+  },
+  "reload_check.json": {
+    "bytes": 121,
+    "sha256": "592c9a60d311842ea1ea4951295ef5c60fec96396104d823f6b97e44a00be538"
+  },
+  "reload_counter_tests.json": {
+    "bytes": 399,
+    "sha256": "a78fd4cd7d0b1edb546313f7fa9e1e74f3862493d44528be65d4c07b34ec5419"
+  },
+  "results.json": {
+    "bytes": 26061,
+    "sha256": "9acb8217daebb8e56aa58ca9fc7e246e88edfe954af26a9a9a5be976af997319"
+  },
+  "split.json": {
+    "bytes": 12917,
+    "sha256": "f5504971b282c95af01b73c96366da7b6e8d01bd9843394cfc37ef2f6b9c4ad6"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "unseen_chars": [
+    "f",
+    "r"
+  ],
+  "unseen_targets": 854,
+  "targets": 10368,
+  "runs": {
+    "Baseline": {
+      "loss_all": 3.209306478500366,
+      "loss_unseen": 7.153172969818115,
+      "loss_other": 2.855295181274414,
+      "correct_unseen": 0,
+      "accuracy_other": 0.48202648758888245
+    },
+    "Variant": {
+      "loss_all": 2.9383602142333984,
+      "loss_unseen": 7.4757981300354,
+      "loss_other": 2.531068801879883,
+      "correct_unseen": 0,
+      "accuracy_other": 0.518183708190918
+    }
+  },
+  "gap_all": 0.2709463143054349,
+  "gap_excluding_unseen": 0.32422637939453125,
+  "variant_better_docs_excluding_unseen": 36,
+  "ci_95_excluding_unseen": [
+    0.29263412902752556,
+    0.3579757863138285
+  ]
+}

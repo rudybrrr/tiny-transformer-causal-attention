@@ -1,0 +1,22 @@
+{
+  "registered_at": "2026-11-12 01:33:39",
+  "variant": {
+    "ff_hidden": 64,
+    "baseline_ff_hidden": 128
+  },
+  "prediction": "Variant: higher final training loss, lower final validation loss than the baseline.",
+  "baseline_final_val_loss": 3.2093063401587214,
+  "baseline_final_train_loss": 0.20994021122899204,
+  "primary_metric": "final validation loss at update 160",
+  "secondary_metrics": [
+    "final training loss (full set)",
+    "generalisation gap (val - train) at update 160",
+    "lowest validation loss and its update"
+  ],
+  "decision_rule": {
+    "supported": "variant final val loss lower AND 95% bootstrap CI of per-document (baseline - variant) loss excludes 0",
+    "partly_supported": "variant final val loss lower but the CI includes 0",
+    "not_supported": "variant final val loss equal or higher"
+  },
+  "alternative_explanation_to_test": "slower fitting rather than less capacity: compare validation loss at matched training loss"
+}
